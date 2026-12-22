@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { CLINIC_INFO } from '../data/clinicData';
+import { clientConfig } from '../clientConfig';
 
 interface BrandLogoProps {
   variant?: 'mark' | 'full';
@@ -33,8 +33,8 @@ export function BrandLogo({ variant = 'mark', className = '' }: BrandLogoProps) 
     return (
       <div className={`overflow-hidden rounded-2xl bg-white p-2 ${className}`}>
         <img
-          src={CLINIC_INFO.logoSrc}
-          alt="Unique Dental Clinic logo"
+          src={clientConfig.logoSrc}
+          alt={`${clientConfig.clinicFullName} logo`}
           referrerPolicy="no-referrer"
           onError={() => setFailed(true)}
           className="h-full w-full object-contain"
@@ -48,7 +48,7 @@ export function BrandLogo({ variant = 'mark', className = '' }: BrandLogoProps) 
       className={`relative h-10 w-10 shrink-0 overflow-hidden rounded-xl bg-white ${className}`}
     >
       <img
-        src={CLINIC_INFO.logoSrc}
+        src={clientConfig.logoSrc}
         alt=""
         aria-hidden="true"
         referrerPolicy="no-referrer"
