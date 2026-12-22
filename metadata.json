@@ -1,0 +1,6 @@
+{
+  "name": "Unique Dental Clinic",
+  "description": "Gentle, pain-free 24/7 routine and emergency dental care on KN 102 St, Kigali, Rwanda. Book effortlessly on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
